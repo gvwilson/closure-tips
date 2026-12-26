@@ -5,7 +5,7 @@
 \vspace*{0.2in}
 
 \begin{flushleft}
-  {\Large \textbf\newline{Nine Quick Tips for Shutting Down Small Research Software Projects}}
+  {\Large \textbf\newline{Ten Quick Tips for Downsizing and Closing Small Research Software Projects}}
   \newline
   \\
   {Greg Wilson}\textsuperscript{1*}
@@ -14,6 +14,472 @@
   \textbf{1} Third Bit, Toronto, Ontario, Canada\\
   * Corresponding author, gvwilson@third-bit.com.
 \end{flushleft}
+
+Every project ends eventually:
+its need disappears,
+its funding runs out,
+or people just move on to other things~\cite{tamburri2020}.
+Others shrink before they end,
+continuing with less money and fewer people.
+But while there are thousands of books about starting and growing projects,
+only a few talk about how to wind them down.
+That's a shame,
+because planning for the end can make it less painful,
+and sometimes it entirely.
+
+This paper is a short guide to downsizing and closing small research software projects.
+By \emph{downsizing}~\cite{cascio1993,datta2010},
+we mean that the project becomes smaller but continues running;
+by \emph{closure},
+we mean that it shuts down entirely with no firm prospect of restarting.
+Closure can be \emph{deliberate},
+meaning plans have been made in advance,
+or \emph{abrupt},
+meaning plans have not been made or are out of date and therefore not useful.
+Throughout,
+we assume that you aren't an experienced system administrator,
+and that any preparations you make
+are extra work on top of your normal load.
+Managing IT disasters in small research software teams is covered in a companion paper~\cite{wilson2027}.
+
+Three general principles cut across the specific tips:
+
+\begin{enumerate}
+
+\item
+  Decisions made under stress are worse than decisions made in advance,
+  so teams should make the important ones now.
+  However,
+  they usually won't,
+  either because they don't have the time and energy,
+  or because of the social stigma and impact on morale of talking about worst cases.
+
+\item
+  People can work around structural or interpersonal problems under normal circumstances.
+  In an emergency,
+  though,
+  they don't have the time or emotional capacity to do that.
+  Plans and procedures should therefore assume that
+  pre-existing stresses within the team will be amplified.
+
+\item
+  Most institutions have research computing groups,
+  data librarians,
+  legal departments,
+  a human resources team,
+  and other specialists who can help in difficult times.
+  Getting to know them now will help during normal operation,
+  and will make interacting with them much easier when things are falling apart around you.
+
+\end{enumerate}
+
+\section*{Tip 1: Things you shouldn't do.}
+
+An \emph{abstinence solution} is one that ``solves'' a problem
+by pretending people will behave in ways they won't.
+(The name comes from public figures saying that
+the problems of teenage pregnancy and sexually-transmitted disease
+can be solved by counseling people not to have sex.)
+People put forward abstinence solutions
+to avoid the discomfort of actually addressing a problem.
+When a project is in trouble,
+though,
+the world doesn't care if team members are uncomfortable or not.
+Abstinence solutions are therefore doubly harmful,
+as teams must do extra work to sweep them out of the way
+before they can address their problem honestly.
+
+Similarly,
+well-meaning people often create \emph{fantasy documents}
+to satisfy institutional requirements
+that are impractical in real situations,
+or that no-one except the author has ever seen or thought about.
+Again,
+these actually get in the way in a crisis.
+
+\section*{Tip 2: Decide who is in charge.}
+
+Every team has a decision-making process (e.g., Martha's Rules~\cite{minahan1986}),
+but it is rarely written down.
+As a result,
+when projects are in trouble
+they often lose valuable time to debates over who's allowed to decide what.
+
+You should therefore write one paragraph that says
+who makes decisions when there isn't time for the usual process,
+what they are allowed to decide,
+and what must not be lost during the transition.
+If your project already uses a ``benevolent dictator'' model (e.g., is a lab with a PI),
+that person is the obvious choice,
+but if the project is shutting down in a hurry,
+the odds are that other things are falling apart as well,
+so it may be more realistic to name someone else.
+
+\section*{Tip 3: Write an advance directive.}
+
+An \emph{advance directive} is an extension of the ``who's in charge'' document from Tip~2.
+It specifies the conditions under which the project should shut down
+(e.g., ``no software release in the last twelve months'' or ``ninety days without funding''),
+who has authority to make that call,
+and whether the goal is
+to stop work but keep assets such as its data and website available for some period of time,
+or to turn off the lights completely.
+If you write one,
+give it to someone outside the group,
+ask what scenario it does not handle,
+and add that.
+
+To help with downsizing,
+make sure the advance directive distinguishes core and non-core project activities
+so that the latter can be shut down first.
+If your first thought is, ``They're all core or we wouldn't be doing them,''
+remember that if the budget is cut in half,
+that decision \emph{will} be made.
+
+\begin{notebox}
+
+It is tempting to keep the list private to avoid damaging morale,
+since it essentially says that some people's work is less important than others'.
+However,
+doing that harms your project in three ways:
+
+\begin{enumerate}
+
+\item
+  It increases the probability that the advance directive won't be used at all
+  because no-one with the time to follow it in a crisis will know it exists.
+
+\item
+  It denies people who are going to be affected
+  a chance to have a say in what happens to them.
+
+\item
+  It reinforces the stigma around talking honestly about endings,
+  which makes everything else more difficult.
+
+\end{enumerate}
+
+\end{notebox}
+
+If closure is abrupt
+and you haven't written an advance directive or selected an emergency decision maker,
+don't waste time on the former.
+Instead,
+select the latter,
+make sure everyone knows who it is,
+and start work on Tip~4.
+
+Here and elsewhere,
+triage with MoSCoW:
+must do,
+should do,
+could do,
+and will not do.
+``Will not do'' includes everything that amounts to ``do it properly''.
+
+\section*{Tip 4: List the assets you cannot lose.}
+
+Knowing what you have is the first step to preserving,
+handing it on,
+or making sure someone else can't mis-use it.
+In order,
+you should worry about access credentials,
+contracts and funds,
+your data,
+your web domain (if you have one),
+and your software.
+This order minimizes the risk of someone doing something they shouldn't
+(such as masquerading as your project after it shuts down),
+the risk of you winding up in court
+(because a bill hasn't been paid),
+and the risk of losing things that are irreplaceable
+(software can be rewritten,
+but original data cannot be regenerated).
+
+A list that was true two years ago is almost certainly a fantasy document today.
+If you are subject to annual audits,
+use those as an opportunity to update the list.
+For each item,
+record both its legal owner
+and its operator (the person who manages it today).
+If you are handing things over to another project,
+be clear whether it is an \emph{asset transfer},
+in which control of selected items moves to a new owner,
+or an \emph{entity transfer},
+in which the whole legal entity moves,
+including liabilities nobody has discovered yet.
+If you don't understand the difference,
+or aren't sure it applies in your jurisdiction,
+consult your institution's legal team rather than guessing.
+
+If the project is downsizing,
+use the list to sort assets into keep, give away, and discard.
+For each thing you are giving away or discarding,
+specify when you would take it back or get a replacement.
+(If the answer is that you wouldn't,
+consider getting rid of it now.)
+
+If closure is deliberate,
+update the list before anyone takes any action,
+then update it again as assets are archived, transferred, or disposed of.
+A current list helps you keep control if the end turns out more abrupt than expected.
+
+If closure is abrupt
+and the list is nonexistent or stale,
+spend ten minutes writing down everything you remember using in the last few weeks.
+Act on the partial list immediately rather than waiting for it to be complete:
+taking next steps will remind you of things you originally forgot.
+
+\section*{Tip 5: Shut down or transfer accounts.}
+
+The lottery factor (also called the bus factor) is
+the number of people who would have to disappear
+in order to bring the project to a halt~\cite{avelino2016,avelino2019}.
+Most small projects have a lottery factor of one,
+and most suggestions for fixing this are abstinence solutions:
+in practice,
+people don't have time to master multiple roles,
+and won't keep up to date as those roles change.
+However,
+there are things that small teams who are already stretched can do
+that will pay off immediately:
+
+\begin{enumerate}
+
+\item
+  Keep a one-page list of the accounts that control the project's assets
+  (repository, package registry, domain, cloud, data store)
+  and who can get into each.
+
+\item
+  Know which accounts belong to the institution and which are personal.
+  Institutional accounts will be closed when the project or the institution goes,
+  so anything you need later must be copied out before that happens.
+
+\item
+  Transfer access a step ahead of the responsibility it controls,
+  and revoke it when someone leaves.
+
+\item
+  Have people record short screencasts of themselves doing things
+  like building the package or deploying the application.
+  This is (almost) no extra work,
+  and will capture details they wouldn't think to write down.
+
+\end{enumerate}
+
+Don't consolidate accounts into new single points of failure if a project is downsizing.
+Instead,
+use it as an opportunity to rationalize those accounts.
+If the project is closing,
+grant access to project resources to non-institutional accounts,
+if only so that you can take care of things you forgot to do before closure
+once the dust settles.
+(Again,
+consult your institution's legal team to make sure you're allowed to do this.)
+If you do this,
+\emph{test the new accounts} before you lose the ability to change things.
+
+\section*{Tip 6: Document ``why'', not ``what''.}
+
+Anyone who looks at the project after you're gone
+will probably have an easier time figuring out what it contained
+than why it was structured the way it was.
+After all,
+they weren't in the hallway two years ago
+when you had that crucial discussion about regulatory compliance.
+
+A README that explains the project was meant to solve is more useful than API documentation
+because it tells a stranger why anyone should care,
+and because LLMs are much better at reconstructing the former than the latter.
+You should therefore write one page explaining what the project is,
+what works,
+what is broken or incomplete,
+and where code, data, and results live~\cite{lee2018},
+then add the \emph{normalized deviations} that everyone learned to work around.
+(If you write this before you need it,
+it is useful for onboarding and advertising.)
+
+AI can help draft it:
+give the LLM as much of the current content as you can share without violating anyone's privacy,
+and then ask it to draft a three-paragraph summary.
+``Draft'' is the key word here:
+on their own,
+LLMs invariably write bland generalities when sharp specifics are needed,
+or low-level technical details (including references to particular lines of code)
+when a high-level overview of the architecture or its evolution is what's needed.
+
+If the project is downsizing,
+add what was deferred, delegated, or dropped,
+the reasons for each decision,
+and the condition for reversing each cut.
+
+If the project is closing,
+either deliberately or abrupty,
+publish those three paragraphs on the project's home page
+along with its achievements,
+its archive location,
+and pointers to alternatives or successors.
+Do \emph{not} worry about updating tutorials,
+test plans,
+or other things needed to operate the project.
+
+\section*{Tip 7: Tell people what you know and when you will know more.}
+
+Rumors are worse than bad news,
+so tell people what you know,
+what you are doing,
+and when you expect to know more,
+as soon as you can.
+Use the project's own channels (e.g., your  mailing list),
+but also broadcast via other channels:
+a change to your README only reaches the core members,
+and they are the people least likely to be surprised.
+
+Three errors make things worse in a crisis:
+silence, which lets stakeholders fill the vacuum with rumor;
+denial, which asserts the problem is not serious;
+and diminishment, which admits the problem but minimizes it~\cite{coombs2007}.
+Avoiding these mistakes is easy in theory but hard in practice:
+as soon as you say something publicly
+you will have to start dealing with questions and suggestions from your stakeholders,
+which increases the burden on you.
+You can ameliorate this by splitting the responsibilities of operation and communication,
+but only if your team is large enough.
+
+Run drafts of your announcements past someone outside your team
+(e.g., someone from your institution's legal department
+or the leader of another open source project).
+If you have an advance directive,
+a point-form summary of it will help you explain reasons, timelines, and plans.
+
+\begin{notebox}
+  
+``Communicate early, communicate often'' may \emph{not} be the best strategy with downsizing.
+If you need time to negotiate the scope of the losses,
+it isn't fair (or feasible) to do that in public.
+If closure is abrupt,
+news may leak before you're ready to talk about what's happening.
+Notify the team immediately of every new development
+so that they don't hear bad news for the first time from someone else,
+but hold yourself to a twice-a-day schedule for external announcements.
+
+\end{notebox}
+
+\section*{Tip 8: Settle the obligations that can hurt you later.}
+
+An ending changes what you owe people,
+but you cannot renegotiate everything.
+You should therefore build exit clauses into contracts and development agreements from the start,
+and your advance directive should identify the obligations that carry legal or financial risk,
+such as grants and final reports,
+contracts,
+and confidential data,
+and any services that users depend on~\cite{morin2012}.
+For each,
+say what you will still deliver,
+what you will not,
+and when.
+In particular:
+
+\begin{itemize}
+
+\item
+  transfer or release trademarks, domains, and social media handles explicitly;
+
+\item
+  close financial accounts;
+
+\item
+  dispose of residual funds;
+
+\item
+  file final grant reports; and
+
+\item
+  make sure end-of-employment paperwork has been taken care of.
+
+\end{itemize}
+
+If your project is downsizing,
+renegotiate deliverables and deadlines explicitly.
+Don't try to absorb a funding cut silently:
+you're going to be able to do less,
+and if people downstream don't know why,
+it can harm your reputation.
+
+Make sure to do everything by email,
+not in chat or or calls,
+so that both parties have a record of what was actually decided when
+and can make corrections if anything was misunderstood.
+if you \emph{are} using chat or calls,
+follow up every conversation with an email.
+
+\section*{Tip 9: Leave a public copy and a way to find you.}
+
+Backups protect a continuing project from operational loss;
+preservation makes a closing project usable by strangers.
+The ideal is to follow the \emph{3-2-1 rule} \cite{krogh2009}:
+three copies of every critical asset,
+on two different types of media,
+with one copy off-site.
+In case of closure,
+the minimum is one public copy of the code and data,
+in a place people can access after your project shuts down,
+along with a forwarding address that works after project accounts go dark.
+
+If you can do more,
+archive the code to a persistent location such as
+\withurl{Zenodo}{https://zenodo.org/} or \withurl{Software Heritage}{https://www.softwareheritage.org/}
+and assign a DOI to the final release~\cite{dicosmo2020}.
+Export the issue tracker and mailing list,
+and migrate the web content before the domain lapses.
+Most importantly,
+help the community find each other independently:
+a mailing list or forum they control will survive your shutdown.
+
+If closure is abrupt,
+create a public copy even if it is messy
+and then leave a forwarding address.
+If you have time to save the issues and discussion threads, do so:
+they will help people and LLMs find things after you're gone.
+
+\section*{Tip 10: Take care of yourself and your team.}
+
+A closure is a loss, even when it is voluntary~\cite{sutton1987},
+and people will react differently:
+some will move on immediately,
+while others will need time to absorb what has happened.
+Neither response is more competent or more committed than the other.
+
+When downsizing or going through deliberate closure,
+people will grieve before the end arrives,
+while still doing the work of closing down.
+Acknowledging that will help them.
+The first conversation should be explicit about what is happening
+rather than starting with logistics,
+and it should be honest about what is certain and what is not.
+An abrupt closure leaves less time for that:
+people are dealing with the news while they are still doing the work,
+so expect the grief to arrive afterwards,
+and check in with them once the emergency is over.
+
+Watch for survivor guilt after downsizing~\cite{brockner1992},
+and do not reward survivors with two jobs.
+If someone must be fired, check the law, avoid surprises, keep the delivery brief, and keep a record.
+Remember that they cannot schedule grief;
+it may be weeks or months before they're ready to talk about how they feel.
+
+Above all,
+remember the things that \emph{did} work,
+not just what didn't or that the project ended.
+Share what worked and what didn't through talks, posts, and reports.
+It helps other teams avoid the same landmines,
+and writing about difficult experiences has documented benefits for the people involved.
+Hold a goodbye ceremony,
+however small,
+to celebrate what your and your colleagues accomplished,
+and remember:
 
 \begin{quote}
   Every new beginning comes from some other beginning's end. \\
