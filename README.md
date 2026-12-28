@@ -1,3 +1,4 @@
-# Nine Quick Tips for Shutting Down Small Research Software Projects
+# Ten Quick Tips for Shutting Down Small Research Software Projects
 
-[Greg Wilson](https://third-bit.com/)
+-   [current draft](./closure-tips.pdf)
+-   [Greg Wilson](https://third-bit.com/)
